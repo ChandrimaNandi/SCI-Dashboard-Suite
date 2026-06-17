@@ -85,7 +85,7 @@ SCI Dashboard/
 
 ---
 
-## 🔑 Key Features
+## Key Features
 
 ### Cloud Dashboard
 
